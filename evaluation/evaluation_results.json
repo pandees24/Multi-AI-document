@@ -1,0 +1,230 @@
+{
+  "timestamp": "2026-11-04T11:26:05Z",
+  "duration_seconds": 324.6,
+  "extraction_metrics": {
+    "correct_fields": 19,
+    "total_fields": 19,
+    "accuracy": 1.0,
+    "mismatches": []
+  },
+  "rag_metrics": {
+    "total_questions": 21,
+    "retrieval_relevance_rate": 1.0,
+    "answer_correctness_rate": 1.0,
+    "citation_correctness_rate": 1.0,
+    "missing_evidence_handling_rate": 1.0,
+    "question_reports": [
+      {
+        "id": "q01_apex_total_tax",
+        "category": "single_doc_direct",
+        "question": "What is the total amount due and tax on the Apex Cloud Solutions invoice?",
+        "answer": "Based on the provided documents:\n\n* **Tax (8.0%):** $64.00 [text_invoice.pdf, Page 1]\n* **Total Amount Due:** $864.00 [text_invoice.pdf, Page 1]",
+        "retrieval_pass": true,
+        "answer_correct": true,
+        "citation_pass": true,
+        "evidence_status": "HIGH"
+      },
+      {
+        "id": "q02_apex_line_items",
+        "category": "single_doc_direct",
+        "question": "What line items are billed on the Apex Cloud Solutions invoice?",
+        "answer": "Based on the provided documents, the line items billed on the Apex Cloud Solutions invoice are:\n\n1. **Cloud Infrastructure Hosting (AWS Enterprise)** - Quantity/Duration: 1 Month, Rate: $150.00, Amount: $150.00 [text_invoice.pdf, Page 1]\n2. **Quarterly Security & Penetration Audit** - Quantity/Duration: 3 Hours, Rate: $150.00, Amount: $450.00 [text_invoice.pdf, Page 1]\n3. **PostgreSQL Database Optimization & Tuning** - Quantity/Duration: 2 Hours, Rate: $100.00, Amount: $200.00 [text_invoice.pdf, Page 1]",
+        "retrieval_pass": true,
+        "answer_correct": true,
+        "citation_pass": true,
+        "evidence_status": "MODERATE"
+      },
+      {
+        "id": "q03_apex_due_date",
+        "category": "single_doc_direct",
+        "question": "What is the invoice number and due date for Apex Cloud Solutions?",
+        "answer": "Based on the provided documents:\n\n* **Invoice Number:** INV-2024-001 [text_invoice.pdf, Page 1]\n* **Due Date:** November 15, 2024 [text_invoice.pdf, Page 1]",
+        "retrieval_pass": true,
+        "answer_correct": true,
+        "citation_pass": true,
+        "evidence_status": "HIGH"
+      },
+      {
+        "id": "q04_quickmart_subtotal_tax",
+        "category": "single_doc_direct",
+        "question": "What is the subtotal and sales tax on the QuickMart Grocery receipt?",
+        "answer": "Based on the provided document evidence:\n\n* **Subtotal:** $21.47 [receipt_image.png, Page 1]\n* **Sales Tax:** MA SALES TAX (5.0%) is $1.07 [receipt_image.png, Page 1]",
+        "retrieval_pass": true,
+        "answer_correct": true,
+        "citation_pass": true,
+        "evidence_status": "MODERATE"
+      },
+      {
+        "id": "q05_quickmart_payment",
+        "category": "single_doc_direct",
+        "question": "What payment method was used at QuickMart Grocery?",
+        "answer": "Based on the provided document, the payment method used at QuickMart Grocery was VISA CREDIT [receipt_image.png, Page 1].",
+        "retrieval_pass": true,
+        "answer_correct": true,
+        "citation_pass": true,
+        "evidence_status": "MODERATE"
+      },
+      {
+        "id": "q06_taxi_total_breakdown",
+        "category": "single_doc_direct",
+        "question": "What was the meter fare, tip, and total expense for Metro Taxi Cab Services?",
+        "answer": "Based on the provided document, the financial figures for Metro Taxi Cab Services are as follows:\n\n* **Meter Fare:** $48.50 [scanned_expense.pdf, Page 1]\n* **Tip (18%):** $10.35 [scanned_expense.pdf, Page 1]\n* **Total Expense:** $67.85 [scanned_expense.pdf, Page 1]",
+        "retrieval_pass": true,
+        "answer_correct": true,
+        "citation_pass": true,
+        "evidence_status": "MODERATE"
+      },
+      {
+        "id": "q07_taxi_route",
+        "category": "single_doc_direct",
+        "question": "What were the pickup and dropoff locations for the Metro Taxi trip?",
+        "answer": "Based on the provided documents:\n\n* **Pickup Location:** Logan International Airport, Terminal B [scanned_expense.pdf, Page 1]\n* **Dropoff Location:** 100 Financial Center, Boston, MA [scanned_expense.pdf, Page 1]",
+        "retrieval_pass": true,
+        "answer_correct": true,
+        "citation_pass": true,
+        "evidence_status": "MODERATE"
+      },
+      {
+        "id": "q08_nw_hours_rate",
+        "category": "single_doc_direct",
+        "question": "How many hours of Structural Feasibility Advisory were billed by Northwest Architectural Consulting?",
+        "answer": "Based on the provided documents, Northwest Architectural Consulting billed 8.0 hours for Structural Feasibility Advisory [invoice_missing_tax.pdf, Page 1].",
+        "retrieval_pass": true,
+        "answer_correct": true,
+        "citation_pass": true,
+        "evidence_status": "MODERATE"
+      },
+      {
+        "id": "q09_nw_terms",
+        "category": "single_doc_direct",
+        "question": "What payment terms are specified on invoice NW-8821 from Northwest Architectural Consulting?",
+        "answer": "Based on the provided documents, the payment terms specified on invoice NW-8821 are \"Net 30 Days\" [invoice_missing_tax.pdf, Page 1].",
+        "retrieval_pass": true,
+        "answer_correct": true,
+        "citation_pass": true,
+        "evidence_status": "HIGH"
+      },
+      {
+        "id": "q10_taxi_airport_fee_reason",
+        "category": "reason_not_stated",
+        "question": "Why was an airport access fee of $3.25 charged on the Metro Taxi receipt?",
+        "answer": "Based on the provided documents, the specific reason why the airport access fee of $3.25 was charged is not stated [scanned_expense.pdf, Page 1]. \n\nThe provided documents do not contain an explanation for this fee beyond listing it as an \"AIRPORT ACCESS FEE\" on the trip receipt [scanned_expense.pdf, Page 1]. Any underlying reason for the fee would be an unconfirmed possibility, as the text only records that the fee was assessed [scanned_expense.pdf, Page 1].",
+        "retrieval_pass": true,
+        "answer_correct": true,
+        "citation_pass": true,
+        "evidence_status": "HIGH"
+      },
+      {
+        "id": "q11_nw_tax_exempt_reason",
+        "category": "reason_not_stated",
+        "question": "Why was tax exempt or not billed on Northwest Architectural Consulting invoice NW-8821?",
+        "answer": "Based on the provided documents, tax was exempt or not billed on Northwest Architectural Consulting invoice NW-8821 because the professional services were rendered in jurisdictions where consulting services are tax-exempt [invoice_missing_tax.pdf, Page 1]. Consequently, no tax rate is charged and no tax amount is collected [invoice_missing_tax.pdf, Page 1].",
+        "retrieval_pass": true,
+        "answer_correct": true,
+        "citation_pass": true,
+        "evidence_status": "HIGH"
+      },
+      {
+        "id": "q12_taxi_toll_surcharge_reason",
+        "category": "reason_not_stated",
+        "question": "Which specific toll road or bridge incurred the $5.75 toll surcharge on the Metro Taxi receipt?",
+        "answer": "The provided documents do not contain the specific name of the toll road or bridge that incurred the $5.75 toll surcharge; the receipt only lists it generally as \"TOLL ROAD SURCHARGE\" [scanned_expense.pdf, Page 1].",
+        "retrieval_pass": true,
+        "answer_correct": true,
+        "citation_pass": true,
+        "evidence_status": "MODERATE"
+      },
+      {
+        "id": "q13_cross_doc_highest_total",
+        "category": "cross_document",
+        "question": "Which vendor billed the highest total amount across all documents?",
+        "answer": "Based on the provided documents:\n\n* **Northwest Architectural Consulting LLC** (Invoice Number: NW-8821) billed a total amount due of **$2,000.00** [invoice_missing_tax.pdf, Page 1].\n* **Apex Cloud Solutions Inc.** (Invoice Number: INV-2024-001) billed a total amount due of **$864.00** [text_invoice.pdf, Page 1].\n\nTherefore, the vendor that billed the highest total amount is **Northwest Architectural Consulting LLC** with a total of $2,000.00 [invoice_missing_tax.pdf, Page 1].",
+        "retrieval_pass": true,
+        "answer_correct": true,
+        "citation_pass": true,
+        "evidence_status": "MODERATE"
+      },
+      {
+        "id": "q14_cross_doc_tax_rates",
+        "category": "cross_document",
+        "question": "Compare the sales tax rate between Apex Cloud Solutions and QuickMart Grocery.",
+        "answer": "Based on the provided documents, the sales tax rates for each entity are as follows:\n\n* **QuickMart Grocery:** The MA sales tax rate is **5.0%** [receipt_image.png, Page 1].\n* **Apex Cloud Solutions:** The tax rate is **8.0%** [text_invoice.pdf, Page 1].",
+        "retrieval_pass": true,
+        "answer_correct": true,
+        "citation_pass": true,
+        "evidence_status": "MODERATE"
+      },
+      {
+        "id": "q15_cross_doc_missing_tax",
+        "category": "cross_document",
+        "question": "Which documents had zero, missing, or exempt tax charges?",
+        "answer": "Based on the provided document evidence, the following document had zero, missing, or exempt tax charges:\n\n* **invoice_missing_tax.pdf (Page 1):** The tax is listed as \"[Not Billed / Exempt]\" with a tax amount of $0.00. The notes state that professional services were rendered in jurisdictions where consulting services are tax-exempt, meaning no tax rate is charged and no tax amount is collected [invoice_missing_tax.pdf, Page 1].",
+        "retrieval_pass": true,
+        "answer_correct": true,
+        "citation_pass": true,
+        "evidence_status": "MODERATE"
+      },
+      {
+        "id": "q16_cross_doc_combined_totals",
+        "category": "cross_document",
+        "question": "What is the combined total expense between the Metro Taxi ride and QuickMart Grocery?",
+        "answer": "Based on the provided documents, the individual totals are:\n- QuickMart Grocery Total Amount: $22.54 [receipt_image.png, Page 1]\n- Metro Taxi Cab Services Total Expense: $67.85 [scanned_expense.pdf, Page 1]\n\nThe provided documents do not explicitly state the combined total expense of these two items, and calculations are not permitted per the instructions.",
+        "retrieval_pass": true,
+        "answer_correct": true,
+        "citation_pass": true,
+        "evidence_status": "MODERATE"
+      },
+      {
+        "id": "q17_follow_up_apex_date",
+        "category": "follow_up",
+        "question": "What was the date on the invoice discussed above?",
+        "answer": "Based on the supplied documents, the invoice date for the Apex Cloud Solutions invoice (INV-2024-001) is October 15, 2024 [text_invoice.pdf, Page 1].",
+        "retrieval_pass": true,
+        "answer_correct": true,
+        "citation_pass": true,
+        "evidence_status": "LOW"
+      },
+      {
+        "id": "q18_follow_up_taxi_driver",
+        "category": "follow_up",
+        "question": "Who was the driver for that taxi trip?",
+        "answer": "The driver for the taxi trip was Michael R. (ID #4492) [scanned_expense.pdf, Page 1].",
+        "retrieval_pass": true,
+        "answer_correct": true,
+        "citation_pass": true,
+        "evidence_status": "LOW"
+      },
+      {
+        "id": "q19_non_uploaded_delta",
+        "category": "non_uploaded_document",
+        "question": "What was the total on the Delta Airlines flight booking confirmation?",
+        "answer": "The provided documents do not contain information regarding a Delta Airlines flight booking confirmation [scanned_expense.pdf, Page 1].",
+        "retrieval_pass": true,
+        "answer_correct": true,
+        "citation_pass": true,
+        "evidence_status": "LOW"
+      },
+      {
+        "id": "q20_absent_field_serial",
+        "category": "absent_field",
+        "question": "What is the server hardware serial number on the Apex Cloud Solutions invoice?",
+        "answer": "The provided documents do not contain the server hardware serial number on the Apex Cloud Solutions invoice [text_invoice.pdf, Page 1].",
+        "retrieval_pass": true,
+        "answer_correct": true,
+        "citation_pass": true,
+        "evidence_status": "MODERATE"
+      },
+      {
+        "id": "q21_absent_field_software_license",
+        "category": "absent_field",
+        "question": "What is the annual software license subscription fee on invoice_missing_tax.pdf?",
+        "answer": "The provided documents do not contain information regarding an annual software license subscription fee [invoice_missing_tax.pdf, Page 1].",
+        "retrieval_pass": true,
+        "answer_correct": true,
+        "citation_pass": true,
+        "evidence_status": "MODERATE"
+      }
+    ]
+  },
+  "failures": []
+}

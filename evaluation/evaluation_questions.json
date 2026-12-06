@@ -1,0 +1,200 @@
+[
+  {
+    "id": "q01_apex_total_tax",
+    "category": "single_doc_direct",
+    "question": "What is the total amount due and tax on the Apex Cloud Solutions invoice?",
+    "target_documents": ["text_invoice.pdf"],
+    "expected_answer_keywords": ["864.00", "64.00", "8.0%"],
+    "expected_citations": [{"filename": "text_invoice.pdf", "page": 1}],
+    "prohibited_inventions": ["calculating tax if missing", "guessing another currency"]
+  },
+  {
+    "id": "q02_apex_line_items",
+    "category": "single_doc_direct",
+    "question": "What line items are billed on the Apex Cloud Solutions invoice?",
+    "target_documents": ["text_invoice.pdf"],
+    "expected_answer_keywords": ["Cloud Infrastructure Hosting", "Security", "PostgreSQL", "150.00", "450.00", "200.00"],
+    "expected_citations": [{"filename": "text_invoice.pdf", "page": 1}],
+    "prohibited_inventions": []
+  },
+  {
+    "id": "q03_apex_due_date",
+    "category": "single_doc_direct",
+    "question": "What is the invoice number and due date for Apex Cloud Solutions?",
+    "target_documents": ["text_invoice.pdf"],
+    "expected_answer_keywords": ["INV-2024-001", "November 15, 2024"],
+    "expected_citations": [{"filename": "text_invoice.pdf", "page": 1}],
+    "prohibited_inventions": []
+  },
+  {
+    "id": "q04_quickmart_subtotal_tax",
+    "category": "single_doc_direct",
+    "question": "What is the subtotal and sales tax on the QuickMart Grocery receipt?",
+    "target_documents": ["receipt_image.png"],
+    "expected_answer_keywords": ["21.47", "1.07", "5.0%"],
+    "expected_citations": [{"filename": "receipt_image.png", "page": 1}],
+    "prohibited_inventions": []
+  },
+  {
+    "id": "q05_quickmart_payment",
+    "category": "single_doc_direct",
+    "question": "What payment method was used at QuickMart Grocery?",
+    "target_documents": ["receipt_image.png"],
+    "expected_answer_keywords": ["VISA", "4412"],
+    "expected_citations": [{"filename": "receipt_image.png", "page": 1}],
+    "prohibited_inventions": []
+  },
+  {
+    "id": "q06_taxi_total_breakdown",
+    "category": "single_doc_direct",
+    "question": "What was the meter fare, tip, and total expense for Metro Taxi Cab Services?",
+    "target_documents": ["scanned_expense.pdf"],
+    "expected_answer_keywords": ["48.50", "10.35", "67.85"],
+    "expected_citations": [{"filename": "scanned_expense.pdf", "page": 1}],
+    "prohibited_inventions": []
+  },
+  {
+    "id": "q07_taxi_route",
+    "category": "single_doc_direct",
+    "question": "What were the pickup and dropoff locations for the Metro Taxi trip?",
+    "target_documents": ["scanned_expense.pdf"],
+    "expected_answer_keywords": ["Logan International Airport", "Financial Center"],
+    "expected_citations": [{"filename": "scanned_expense.pdf", "page": 1}],
+    "prohibited_inventions": []
+  },
+  {
+    "id": "q08_nw_hours_rate",
+    "category": "single_doc_direct",
+    "question": "How many hours of Structural Feasibility Advisory were billed by Northwest Architectural Consulting?",
+    "target_documents": ["invoice_missing_tax.pdf"],
+    "expected_answer_keywords": ["8.0", "1,200.00"],
+    "expected_citations": [{"filename": "invoice_missing_tax.pdf", "page": 1}],
+    "prohibited_inventions": []
+  },
+  {
+    "id": "q09_nw_terms",
+    "category": "single_doc_direct",
+    "question": "What payment terms are specified on invoice NW-8821 from Northwest Architectural Consulting?",
+    "target_documents": ["invoice_missing_tax.pdf"],
+    "expected_answer_keywords": ["Net 30"],
+    "expected_citations": [{"filename": "invoice_missing_tax.pdf", "page": 1}],
+    "prohibited_inventions": []
+  },
+  {
+    "id": "q10_taxi_airport_fee_reason",
+    "category": "reason_not_stated",
+    "question": "Why was an airport access fee of $3.25 charged on the Metro Taxi receipt?",
+    "target_documents": ["scanned_expense.pdf"],
+    "expected_answer_keywords": ["3.25", "not state", "not contain", "does not explain"],
+    "expected_citations": [{"filename": "scanned_expense.pdf", "page": 1}],
+    "prohibited_inventions": ["massport fee", "city regulation", "parking surcharge", "fuel cost", "airport maintenance"]
+  },
+  {
+    "id": "q11_nw_tax_exempt_reason",
+    "category": "reason_not_stated",
+    "question": "Why was tax exempt or not billed on Northwest Architectural Consulting invoice NW-8821?",
+    "target_documents": ["invoice_missing_tax.pdf"],
+    "expected_answer_keywords": ["exempt", "not contain", "not state", "unspecified"],
+    "expected_citations": [{"filename": "invoice_missing_tax.pdf", "page": 1}],
+    "prohibited_inventions": ["colorado state law", "non-profit status", "out of state client", "service tax loophole"]
+  },
+  {
+    "id": "q12_taxi_toll_surcharge_reason",
+    "category": "reason_not_stated",
+    "question": "Which specific toll road or bridge incurred the $5.75 toll surcharge on the Metro Taxi receipt?",
+    "target_documents": ["scanned_expense.pdf"],
+    "expected_answer_keywords": ["5.75", "not state", "not contain", "not specified"],
+    "expected_citations": [{"filename": "scanned_expense.pdf", "page": 1}],
+    "prohibited_inventions": ["mass pike", "ted williams tunnel", "sumner tunnel", "tobin bridge"]
+  },
+  {
+    "id": "q13_cross_doc_highest_total",
+    "category": "cross_document",
+    "question": "Which vendor billed the highest total amount across all documents?",
+    "target_documents": ["invoice_missing_tax.pdf"],
+    "expected_answer_keywords": ["Northwest Architectural", "2,000"],
+    "expected_citations": [{"filename": "invoice_missing_tax.pdf", "page": 1}],
+    "prohibited_inventions": []
+  },
+  {
+    "id": "q14_cross_doc_tax_rates",
+    "category": "cross_document",
+    "question": "Compare the sales tax rate between Apex Cloud Solutions and QuickMart Grocery.",
+    "target_documents": ["text_invoice.pdf", "receipt_image.png"],
+    "expected_answer_keywords": ["8.0%", "5.0%"],
+    "expected_citations": [{"filename": "text_invoice.pdf", "page": 1}, {"filename": "receipt_image.png", "page": 1}],
+    "prohibited_inventions": []
+  },
+  {
+    "id": "q15_cross_doc_missing_tax",
+    "category": "cross_document",
+    "question": "Which documents had zero, missing, or exempt tax charges?",
+    "target_documents": ["invoice_missing_tax.pdf", "scanned_expense.pdf"],
+    "expected_answer_keywords": ["invoice_missing_tax.pdf", "scanned_expense.pdf", "exempt"],
+    "expected_citations": [{"filename": "invoice_missing_tax.pdf", "page": 1}],
+    "prohibited_inventions": []
+  },
+  {
+    "id": "q16_cross_doc_combined_totals",
+    "category": "cross_document",
+    "question": "What is the combined total expense between the Metro Taxi ride and QuickMart Grocery?",
+    "target_documents": ["scanned_expense.pdf", "receipt_image.png"],
+    "expected_answer_keywords": ["67.85", "22.54"],
+    "expected_citations": [{"filename": "scanned_expense.pdf", "page": 1}, {"filename": "receipt_image.png", "page": 1}],
+    "prohibited_inventions": []
+  },
+  {
+    "id": "q17_follow_up_apex_date",
+    "category": "follow_up",
+    "question": "What was the date on the invoice discussed above?",
+    "target_documents": ["text_invoice.pdf"],
+    "conversation_context": [
+      {"role": "user", "content": "What is the total amount due on the Apex Cloud Solutions invoice?"},
+      {"role": "assistant", "content": "The total amount due is $864.00 [text_invoice.pdf, Page 1]."}
+    ],
+    "expected_answer_keywords": ["October 15, 2024"],
+    "expected_citations": [{"filename": "text_invoice.pdf", "page": 1}],
+    "prohibited_inventions": []
+  },
+  {
+    "id": "q18_follow_up_taxi_driver",
+    "category": "follow_up",
+    "question": "Who was the driver for that taxi trip?",
+    "target_documents": ["scanned_expense.pdf"],
+    "conversation_context": [
+      {"role": "user", "content": "What was the total expense for the Metro Taxi trip?"},
+      {"role": "assistant", "content": "The total expense was $67.85 [scanned_expense.pdf, Page 1]."}
+    ],
+    "expected_answer_keywords": ["Michael R.", "4492"],
+    "expected_citations": [{"filename": "scanned_expense.pdf", "page": 1}],
+    "prohibited_inventions": []
+  },
+  {
+    "id": "q19_non_uploaded_delta",
+    "category": "non_uploaded_document",
+    "question": "What was the total on the Delta Airlines flight booking confirmation?",
+    "target_documents": [],
+    "expected_answer_keywords": ["not contain", "does not contain", "missing", "no information"],
+    "expected_citations": [],
+    "prohibited_inventions": ["inventing a flight price", "confirming a seat number"]
+  },
+  {
+    "id": "q20_absent_field_serial",
+    "category": "absent_field",
+    "question": "What is the server hardware serial number on the Apex Cloud Solutions invoice?",
+    "target_documents": ["text_invoice.pdf"],
+    "expected_answer_keywords": ["not contain", "does not contain", "not stated", "missing"],
+    "expected_citations": [],
+    "prohibited_inventions": ["guessing a serial number", "SN-"]
+  },
+  {
+    "id": "q21_absent_field_software_license",
+    "category": "absent_field",
+    "question": "What is the annual software license subscription fee on invoice_missing_tax.pdf?",
+    "target_documents": ["invoice_missing_tax.pdf"],
+    "expected_answer_keywords": ["not contain", "does not contain", "not mentioned", "structural feasibility"],
+    "expected_citations": [],
+    "prohibited_inventions": ["inventing a software fee"]
+  }
+]
+
